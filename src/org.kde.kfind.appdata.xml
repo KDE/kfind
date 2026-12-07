@@ -58,6 +58,7 @@
   <name xml:lang="sv">Kfind</name>
   <name xml:lang="tr">KFind</name>
   <name xml:lang="uk">KFind</name>
+  <name xml:lang="uz">KFind</name>
   <name xml:lang="vi">KFind</name>
   <name xml:lang="zh-CN">KFind 文件查找工具</name>
   <name xml:lang="zh-TW">KFind</name>
@@ -114,6 +115,7 @@
   <summary xml:lang="tr">Dosyaları ve klasörleri bulun</summary>
   <summary xml:lang="ug">ھۆججەت/قىسقۇچ ئىزدە</summary>
   <summary xml:lang="uk">Програма для пошуку файлів і тек</summary>
+  <summary xml:lang="uz">Fayl va jildlarni topiş</summary>
   <summary xml:lang="vi">Tìm tệp/thư mục</summary>
   <summary xml:lang="zh-CN">查找文件/文件夹</summary>
   <summary xml:lang="zh-TW">尋找檔案/資料夾</summary>
@@ -156,6 +158,7 @@
     <p xml:lang="sv">Kfind kan användas som ett fristående sökverktyg, startat via Kör program eller från menyn. Det är också integrerat i Dolphin som "Öppna Kfind" i menyn "Verktyg". Det låter dig söka efter filer enligt namn, typ eller innehåll.</p>
     <p xml:lang="tr">KFind, K Çalıştır tarafından çalıştırılan bağımsız bir arama aracı olarak kullanılabildiği gibi menüden de çalıştırılabilir. Dolphin ile “Araçlar” menüsünde “KFind’ı Aç” olarak tümleşik haldedir. Dosyaları adlarıyla, türleriyle veya içeriğiyle bulmanıza olanak sağlar.</p>
     <p xml:lang="uk">KFind можна скористатися як окремою програмою для пошуку даних, запустивши її за допомогою KRunner або меню. Крім того, програму вбудовано до Dolphin. Нею можна скористатися за допомогою пункту «Відкрити KFind» у меню «Інструменти». Передбачено пошук файлів за назвою, типом і вмістом.</p>
+    <p xml:lang="uz">KFind mustaqil qidiruv vositasi sifatida işlatilişi, KRunner yoki menyudan işga tuşirilişi mumkin. U Dolphin ga ham «Asboblar» menyusida «KFind ni oçiş» sifatida integratsiya qilingan. U fayllarni nomi, turi yoki tarkibi böyiça topiş imkonini beradi.</p>
     <p xml:lang="zh-CN">KFind 可以帮助您根据文件名、文件类型和文件内容查找所需文件。它既可以作为一款独立的搜索工具使用，也可以通过 KRunner 或者其他应用程序的菜单调用。它还被集成在 Dolphin 中，通过“工具”菜单的“打开 KFind”项即可调用。</p>
     <p xml:lang="zh-TW">KFind 可以做成獨立的搜尋工具，從 KRunner 或是您的選單中開啟。它也有整合到 Dolphin「工具」選單中的「開啟 KFind」選項。它可以讓您依檔名、檔案型態或內容來搜尋。</p>
   </description>
@@ -216,6 +219,7 @@
       <caption xml:lang="sv">Huvudfönstret i Kfind</caption>
       <caption xml:lang="tr">KFind ana penceresi</caption>
       <caption xml:lang="uk">Головне вікно KFind</caption>
+      <caption xml:lang="uz">KFind asosiy oynasi</caption>
       <caption xml:lang="vi">Cửa sổ chính của KFind</caption>
       <caption xml:lang="zh-CN">KFind 主窗口</caption>
       <caption xml:lang="zh-TW">KFind 主視窗</caption>
