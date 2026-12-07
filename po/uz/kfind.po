@@ -2,39 +2,39 @@
 # Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kfindpart\n"
+"Project-Id-Version: kfind\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:01+0000\n"
-"PO-Revision-Date: 2006-01-22 20:49+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kfinddlg.cpp:31
-#, fuzzy, kde-format
-#| msgid "Find Files/Folders"
+#, kde-format
 msgctxt "@title:window"
 msgid "Find Files/Folders"
-msgstr "Fayl/jildlarni qidirish"
+msgstr "Fayl va jildlarni topiş"
 
 #: kfinddlg.cpp:48 kfinddlg.cpp:202
 #, kde-format
 msgctxt "the application is currently idle, there is no active search"
 msgid "Idle."
-msgstr ""
+msgstr "Kutmoqda."
 
 #. i18n as below
 #: kfinddlg.cpp:138
-#, fuzzy, kde-format
+#, kde-format
 msgid "0 items found"
-msgstr "Bitta fayl topildi"
+msgstr "0 ta element topildi"
 
 #: kfinddlg.cpp:177
 #, kde-format
@@ -44,7 +44,7 @@ msgstr "Qidirilmoqda..."
 #: kfinddlg.cpp:204
 #, kde-format
 msgid "Canceled."
-msgstr ""
+msgstr "Bekor qilindi."
 
 #: kfinddlg.cpp:206 kfinddlg.cpp:209 kfinddlg.cpp:212
 #, kde-format
@@ -54,137 +54,130 @@ msgstr "Xato."
 #: kfinddlg.cpp:207
 #, kde-format
 msgid "Please specify an absolute path in the \"Look in\" box."
-msgstr ""
+msgstr "Iltimos, «Qayerda qidiriş» maydonida mutlaq yölni körsating."
 
 #: kfinddlg.cpp:210
 #, kde-format
 msgid "Could not find the specified folder."
-msgstr "Koʻrsatilgan jild topilmadi."
+msgstr "Körsatilgan jildni topib bölmadi."
 
 #: kfinddlg.cpp:233 kfinddlg.cpp:257
-#, fuzzy, kde-format
+#, kde-format
 msgid "one item found"
 msgid_plural "%1 items found"
-msgstr[0] "Bitta fayl topildi"
+msgstr[0] "bitta element topildi"
+msgstr[1] "%1 ta element topildi"
 
 #: kfindtreeview.cpp:45
 msgid "Read-write"
-msgstr "Oʻqish-yozish"
+msgstr "Öqiş-yoziş"
 
 #: kfindtreeview.cpp:46
 msgid "Read-only"
-msgstr "Faqat oʻqishga"
+msgstr "Faqat öqiş"
 
 #: kfindtreeview.cpp:47
 msgid "Write-only"
-msgstr "Faqat yozishga"
+msgstr "Faqat yoziş"
 
 #: kfindtreeview.cpp:48
 msgid "Inaccessible"
-msgstr "Murojaat qilib boʻlmaydi"
+msgstr "Kiriş imkonsiz"
 
 #: kfindtreeview.cpp:68
-#, fuzzy, kde-format
-#| msgid "Name"
+#, kde-format
 msgctxt "file name column"
 msgid "Name"
 msgstr "Nomi"
 
 #: kfindtreeview.cpp:70
-#, fuzzy, kde-format
-#| msgid "In Subfolder"
+#, kde-format
 msgctxt "name of the containing folder"
 msgid "In Subfolder"
 msgstr "Quyi jildda"
 
 #: kfindtreeview.cpp:72
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "file size column"
 msgid "Size"
-msgstr "Hajmi"
+msgstr "Ölçami"
 
 #: kfindtreeview.cpp:74
-#, fuzzy, kde-format
-#| msgid "Modified"
+#, kde-format
 msgctxt "modified date column"
 msgid "Modified"
-msgstr "Oʻzgargan"
+msgstr "Özgargan"
 
 #: kfindtreeview.cpp:76
-#, fuzzy, kde-format
-#| msgid "Permissions"
+#, kde-format
 msgctxt "file permissions column"
 msgid "Permissions"
-msgstr "Huquqlar"
+msgstr "Ruxsatlar"
 
 #: kfindtreeview.cpp:78
-#, fuzzy, kde-format
-#| msgid "First Matching Line"
+#, kde-format
 msgctxt "first matching line of the query string in this file"
 msgid "First Matching Line"
-msgstr "Birinchi mos kelgan satr"
+msgstr "Birinçi mos satr"
 
 #: kfindtreeview.cpp:357
 #, kde-format
 msgctxt "@action:incontextmenu"
 msgid "Copy Location"
-msgstr ""
+msgstr "Joylaşuvni nusxalaş"
 
 #: kfindtreeview.cpp:358
 #, kde-format
 msgctxt "@info:whatsthis copy_location"
 msgid "This will copy the path of the first selected item into the clipboard."
 msgstr ""
+"Bu birinçi tanlangan elementning yölini vaqtinçalik xotiraga nusxalaydi."
 
 #: kfindtreeview.cpp:363
 #, kde-format
 msgid "&Open containing folder(s)"
-msgstr ""
+msgstr "Saqlovçi &jild(lar)ni oçiş"
 
 #: kfindtreeview.cpp:367
 #, kde-format
 msgid "&Delete"
-msgstr ""
+msgstr "&Öçiriş"
 
 #: kfindtreeview.cpp:372
 #, kde-format
 msgid "&Move to Trash"
-msgstr ""
+msgstr "Çiqindilar qutisiga &taşlaş"
 
 #: kfindtreeview.cpp:377
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu File"
 msgid "Properties"
-msgstr "Xossa&lari"
+msgstr "Xususiyatlar"
 
 #: kfindtreeview.cpp:517
-#, fuzzy, kde-format
-#| msgid "Save Results As"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Results As"
-msgstr "Natijalarni saqlash"
+msgstr "Natijalarni boşqa nom bilan saqlaş"
 
 #: kfindtreeview.cpp:542
 #, kde-format
 msgid "Unable to save results."
-msgstr "Natijalarni saqlab boʻlmadi."
+msgstr "Natijalarni saqlab bölmadi."
 
 #: kfindtreeview.cpp:556
 #, kde-format
 msgid "KFind Results File"
-msgstr "KFind natijalar fayli"
+msgstr "KFind natijalari fayli"
 
 #: kfindtreeview.cpp:571
-#, fuzzy, kde-format
-#| msgid "Results were saved to file\n"
+#, kde-format
 msgctxt "%1=filename"
 msgid "Results were saved to: %1"
-msgstr "Natijalar faylga saqlandi\n"
+msgstr "Natijalar şu yerga saqlandi: %1"
 
 #: kftabdlg.cpp:65
-#, fuzzy, kde-format
-#| msgid "&Named:"
+#, kde-format
 msgctxt "this is the label for the name textfield"
 msgid "&Named:"
 msgstr "&Nomi:"
@@ -194,44 +187,43 @@ msgstr "&Nomi:"
 msgctxt "@info:tooltip"
 msgid "You can use wildcard matching and \";\" for separating multiple names"
 msgstr ""
+"Bir neçta nomlarni ajratiş uçun şablon belgilari va «;» dan foydalanişingiz "
+"mumkin"
 
 #: kftabdlg.cpp:74
-#, fuzzy, kde-format
-#| msgid "Look &in:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Look &in:"
-msgstr "&Qaerda:"
+msgstr "Qayerda &qidiriş:"
 
 #: kftabdlg.cpp:77
-#, fuzzy, kde-format
-#| msgid "Include &subfolders"
+#, kde-format
 msgctxt "@option:check"
 msgid "Include &subfolders"
-msgstr "Quyi &jildlarda"
+msgstr "&Quyi jildlarni ham qamrab oliş"
 
 #: kftabdlg.cpp:78
-#, fuzzy, kde-format
-#| msgid "Case s&ensitive search"
+#, kde-format
 msgctxt "@option:check"
 msgid "Case s&ensitive search"
-msgstr "&Katta-kichik harfni farqlash"
+msgstr "&Registrni hisobga olgan qidiruv"
 
 #: kftabdlg.cpp:79
 #, kde-format
 msgid "&Browse..."
-msgstr "&Tanlash"
+msgstr "&Köriş..."
 
 #: kftabdlg.cpp:80
 #, kde-format
 msgctxt "@option:check"
 msgid "&Use files index"
-msgstr ""
+msgstr "Fayllar &indeksidan foydalaniş"
 
 #: kftabdlg.cpp:81
 #, kde-format
 msgctxt "@option:check"
 msgid "Show &hidden files"
-msgstr ""
+msgstr "&Yaşirin fayllarni körsatiş"
 
 #: kftabdlg.cpp:100
 #, kde-format
@@ -247,6 +239,16 @@ msgid ""
 "between</li><li><b>My Document.kwd</b> finds a file of exactly that name</"
 "li></ul></qt>"
 msgstr ""
+"<qt>Qidirayotgan fayl nomini kiriting. <br />Muqobil variantlarni nuqtali "
+"vergul «;» bilan ajratiş mumkin.<br /><br />Fayl nomida quyidagi maxsus "
+"belgilar bölişi mumkin:<ul><li><b>?</b> har qanday bitta belgiga mos keladi</"
+"li><li><b>*</b> nol yoki undan ortiq har qanday belgilarga mos keladi</"
+"li><li><b>[...]</b> qavslar orasidagi har qanday belgilardan biriga mos "
+"keladi</li></ul><br />Qidiruv misollari:<ul><li><b>*.kwd;*.txt</b> .kwd "
+"yoki .txt bilan tugaydigan barça fayllarni topadi</li><li><b>go[dt]</b> god "
+"va got ni topadi</li><li><b>Hel?o</b> «Hel» bilan boşlanib «o» bilan "
+"tugaydigan va orasida bitta belgi bölgan barça fayllarni topadi</"
+"li><li><b>My Document.kwd</b> aynan şu nomdagi faylni topadi</li></ul></qt>"
 
 #: kftabdlg.cpp:121
 #, kde-format
@@ -255,56 +257,51 @@ msgid ""
 "to speed-up the search; remember to update the index from time to time "
 "(using <i>updatedb</i>).</qt>"
 msgstr ""
+"<qt>Bu qidiruvni tezlaştiriş uçun <i>slocate</i> paketi tomonidan yaratilgan "
+"fayllar indeksidan foydalaniş imkonini beradi; indeksni vaqti-vaqti bilan "
+"yangilab turişni unutmang (<i>updatedb</i> yordamida).</qt>"
 
 #: kftabdlg.cpp:165
-#, fuzzy, kde-format
-#| msgid "Find all files created or &modified:"
+#, kde-format
 msgctxt "@option:check"
 msgid "Find all files created or &modified:"
-msgstr ""
-"Quyidagi vaqtda yara&tilgan yoki oʻzgartirilgan hamma fayllarni qidirish:"
+msgstr "Yaratilgan yoki &özgartirilgan barça fayllarni topiş:"
 
 #: kftabdlg.cpp:167
-#, fuzzy, kde-format
-#| msgid "&between"
+#, kde-format
 msgctxt "@option:radio"
 msgid "&between"
-msgstr "&oraligʻda"
+msgstr "&orasida"
 
 #: kftabdlg.cpp:169
-#, fuzzy, kde-format
-#| msgid "and"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "and"
 msgstr "va"
 
 #: kftabdlg.cpp:191
-#, fuzzy, kde-format
-#| msgid "File &size is:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File &size is:"
-msgstr "&Faylning hajmi:"
+msgstr "Fayl &hajmi:"
 
 #: kftabdlg.cpp:204
-#, fuzzy, kde-format
-#| msgid "Files owned by &user:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Files owned by &user:"
-msgstr "Faylning &egasi:"
+msgstr "Fayl egasi (&foydalanuvçi):"
 
 #: kftabdlg.cpp:209
-#, fuzzy, kde-format
-#| msgid "Owned by &group:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Owned by &group:"
-msgstr "&Gruhga tegishli:"
+msgstr "&Guruhga tegişli:"
 
 #: kftabdlg.cpp:212
-#, fuzzy, kde-format
-#| msgid "(none)"
+#, kde-format
 msgctxt "file size isn't considered in the search"
 msgid "(none)"
-msgstr "(yoʻq)"
+msgstr "(yöq)"
 
 #: kftabdlg.cpp:213
 #, kde-format
@@ -314,7 +311,7 @@ msgstr "Kamida"
 #: kftabdlg.cpp:214
 #, kde-format
 msgid "At Most"
-msgstr "Koʻpida"
+msgstr "Köpi bilan"
 
 #: kftabdlg.cpp:215
 #, kde-format
@@ -322,42 +319,38 @@ msgid "Equal To"
 msgstr "Teng"
 
 #: kftabdlg.cpp:217 kftabdlg.cpp:828
-#, fuzzy, kde-format
-#| msgid "Bytes"
+#, kde-format
 msgid "Byte"
 msgid_plural "Bytes"
 msgstr[0] "Bayt"
+msgstr[1] "Bayt"
 
 #: kftabdlg.cpp:218
-#, fuzzy, kde-format
-#| msgid "KB"
+#, kde-format
 msgid "KiB"
 msgstr "Kb"
 
 #: kftabdlg.cpp:219
-#, fuzzy, kde-format
-#| msgid "MB"
+#, kde-format
 msgid "MiB"
 msgstr "Mb"
 
 #: kftabdlg.cpp:220
 #, kde-format
 msgid "GiB"
-msgstr ""
+msgstr "GiB"
 
 #: kftabdlg.cpp:283
-#, fuzzy, kde-format
-#| msgid "File &type:"
+#, kde-format
 msgctxt "label for the file type combobox"
 msgid "File &type:"
-msgstr "Faylning &turi:"
+msgstr "Fayl &turi:"
 
 #: kftabdlg.cpp:288
-#, fuzzy, kde-format
-#| msgid "C&ontaining text:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "C&ontaining text:"
-msgstr "Matndan &iborat:"
+msgstr "Tarkibida &matn bor:"
 
 #: kftabdlg.cpp:294
 #, kde-format
@@ -366,20 +359,22 @@ msgid ""
 "all file types from the list above are supported. Please refer to the "
 "documentation for a list of supported file types.</qt>"
 msgstr ""
+"<qt>Agar körsatilsa, faqat uşbu matnni öz içiga olgan fayllar topiladi. "
+"Eʼtibor bering, yuqoridagi röyxatdagi barça fayl turlari ham qöllab-"
+"quvvatlanmaydi. Qöllab-quvvatlanadigan fayl turlari röyxati uçun hujjatlarga "
+"qarang.</qt>"
 
 #: kftabdlg.cpp:302
-#, fuzzy, kde-format
-#| msgid "Case s&ensitive"
+#, kde-format
 msgctxt "@option:check"
 msgid "Case s&ensitive"
-msgstr "&Katta-kichik harfni farqlash"
+msgstr "&Registrga sezgir"
 
 #: kftabdlg.cpp:303
-#, fuzzy, kde-format
-#| msgid "Include &binary files"
+#, kde-format
 msgctxt "@option:check"
 msgid "Include &binary files"
-msgstr "&Binar fayllar"
+msgstr "&Ikkilik fayllarni ham qamrab oliş"
 
 #: kftabdlg.cpp:306
 #, kde-format
@@ -387,30 +382,31 @@ msgid ""
 "<qt>This lets you search in any type of file, even those that usually do not "
 "contain text (for example program files and images).</qt>"
 msgstr ""
+"<qt>Bu har qanday turdagi faylda, hatto odatda matnni öz içiga olmaydigan "
+"fayllarda ham (masalan, dastur fayllari va rasmlar) qidiriş imkonini beradi."
+"</qt>"
 
 #: kftabdlg.cpp:313
-#, fuzzy, kde-format
-#| msgid "fo&r:"
+#, kde-format
 msgctxt "as in search for"
 msgid "fo&r:"
-msgstr "Qid&irish:"
+msgstr "&uçun:"
 
 #: kftabdlg.cpp:315
-#, fuzzy, kde-format
-#| msgid "Search &metainfo sections:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Search &metainfo sections:"
-msgstr "&Meta-maʼlumot:"
+msgstr "&Metamaʼlumot bölimlarida qidiriş:"
 
 #: kftabdlg.cpp:319
 #, kde-format
 msgid "All Files & Folders"
-msgstr "Hamma fayl va jildlar"
+msgstr "Barça fayllar va jildlar"
 
 #: kftabdlg.cpp:320
-#, fuzzy, kde-format
+#, kde-format
 msgid "Files"
-msgstr "Jildlar"
+msgstr "Fayllar"
 
 #: kftabdlg.cpp:321
 #, kde-format
@@ -420,46 +416,45 @@ msgstr "Jildlar"
 #: kftabdlg.cpp:322
 #, kde-format
 msgid "Symbolic Links"
-msgstr "Ramziy bogʻlar"
+msgstr "Ramziy havolalar"
 
 #: kftabdlg.cpp:323
 #, kde-format
 msgid "Special Files (Sockets, Device Files, ...)"
-msgstr "Maxsus fayllar (soket, uskuna fayli...)"
+msgstr "Maxsus fayllar (soketlar, qurilma fayllari, ...)"
 
 #: kftabdlg.cpp:324
 #, kde-format
 msgid "Executable Files"
-msgstr "Bajarib boʻladigan fayllar"
+msgstr "Bajariladigan fayllar"
 
 #: kftabdlg.cpp:325
 #, kde-format
 msgid "SUID Executable Files"
-msgstr "SUID bajarib boʻladigan fayllar"
+msgstr "SUID bajariladigan fayllar"
 
 #: kftabdlg.cpp:326
 #, kde-format
 msgid "All Images"
-msgstr "Hamma rasmlar"
+msgstr "Barça rasmlar"
 
 #: kftabdlg.cpp:327
 #, kde-format
 msgid "All Video"
-msgstr "Hamma videolar"
+msgstr "Barça videolar"
 
 #: kftabdlg.cpp:328
 #, kde-format
 msgid "All Sounds"
-msgstr "Hamma tovushlar"
+msgstr "Barça tovuşlar"
 
 #: kftabdlg.cpp:393
 #, kde-format
 msgid "Name/&Location"
-msgstr "Nomi/&Joyi"
+msgstr "Nomi/&Joylaşuvi"
 
 #: kftabdlg.cpp:394
-#, fuzzy, kde-format
-#| msgid "C&ontents"
+#, kde-format
 msgctxt "tab name: search by contents"
 msgid "C&ontents"
 msgstr "&Tarkibi"
@@ -467,7 +462,7 @@ msgstr "&Tarkibi"
 #: kftabdlg.cpp:395
 #, kde-format
 msgid "&Properties"
-msgstr "Xossa&lari"
+msgstr "&Xossalari"
 
 #: kftabdlg.cpp:399
 #, kde-format
@@ -477,6 +472,10 @@ msgid ""
 "title, an album</li><li><b>Images (png...)</b> Search images with a special "
 "resolution, comment...</li></ul></qt>"
 msgstr ""
+"<qt>Fayllarning maxsus izohlari/metamaʼlumotlari içida qidiriş<br />Baʼzi "
+"misollar:<br /><ul><li><b>Audio fayllar (mp3...)</b> id3 tegidan sarlavha, "
+"albomni qidiriş</li><li><b>Rasmlar (png...)</b> Maxsus ölçamli, izohli "
+"rasmlarni qidiriş...</li></ul></qt>"
 
 #: kftabdlg.cpp:407
 #, kde-format
@@ -485,103 +484,105 @@ msgid ""
 "(mp3...)</b> This can be Title, Album...</li><li><b>Images (png...)</b> "
 "Search only in Resolution, Bitdepth...</li></ul></qt>"
 msgstr ""
+"<qt>Agar körsatilsa, faqat uşbu maydonda qidiriş<br /><ul><li><b>Audio "
+"fayllar (mp3...)</b> Bu Sarlavha, Albom bölişi mumkin...</li><li><b>Rasmlar "
+"(png...)</b> Faqat Ölçam, Rang çuqurligida qidiriş...</li></ul></qt>"
 
 #: kftabdlg.cpp:548
 #, kde-format
 msgid "Unable to search within a period which is less than a minute."
-msgstr ""
+msgstr "Bir daqiqadan kam bölgan davr içida qidirib bölmaydi."
 
 #: kftabdlg.cpp:559
 #, kde-format
 msgid "The date is not valid."
-msgstr "Sana haqiqiy emas."
+msgstr "Sana yaroqsiz."
 
 #: kftabdlg.cpp:561
 #, kde-format
 msgid "Invalid date range."
-msgstr "Sananing chegarasi haqiqiy emas."
+msgstr "Yaroqsiz sana oraliği."
 
 #: kftabdlg.cpp:563
 #, kde-format
 msgid "Unable to search dates in the future."
-msgstr ""
+msgstr "Kelajakdagi sanalarni qidirib bölmaydi."
 
 #: kftabdlg.cpp:635
 #, kde-format
 msgid "Size is too big. Set maximum size value?"
-msgstr ""
+msgstr "Hajm juda katta. Maksimal hajm qiymati örnatilsinmi?"
 
 #: kftabdlg.cpp:635
-#, fuzzy, kde-format
+#, kde-format
 msgid "Error"
-msgstr "Xato."
+msgstr "Xato"
 
 #: kftabdlg.cpp:635
 #, kde-format
 msgid "Set"
-msgstr ""
+msgstr "Örnatiş"
 
 #: kftabdlg.cpp:635
 #, kde-format
 msgid "Do Not Set"
-msgstr ""
+msgstr "Örnatmaslik"
 
 #: kftabdlg.cpp:818
-#, fuzzy, kde-format
-#| msgid "&during the previous"
+#, kde-format
 msgctxt ""
 "during the previous minute(s)/hour(s)/...; dynamic context 'type': 'i' "
 "minutes, 'h' hours, 'd' days, 'm' months, 'y' years"
 msgid "&during the previous"
 msgid_plural "&during the previous"
-msgstr[0] "o&xirgi vaqt ichida"
+msgstr[0] "&avvalgi"
+msgstr[1] "&avvalgi"
 
 #: kftabdlg.cpp:819
-#, fuzzy, kde-format
-#| msgid "minute(s)"
+#, kde-format
 msgctxt "use date ranges to search files by modified time"
 msgid "minute"
 msgid_plural "minutes"
 msgstr[0] "daqiqa"
+msgstr[1] "daqiqa"
 
 #: kftabdlg.cpp:820
-#, fuzzy, kde-format
-#| msgid "hour(s)"
+#, kde-format
 msgctxt "use date ranges to search files by modified time"
 msgid "hour"
 msgid_plural "hours"
 msgstr[0] "soat"
+msgstr[1] "soat"
 
 #: kftabdlg.cpp:821
-#, fuzzy, kde-format
-#| msgid "day(s)"
+#, kde-format
 msgctxt "use date ranges to search files by modified time"
 msgid "day"
 msgid_plural "days"
 msgstr[0] "kun"
+msgstr[1] "kun"
 
 #: kftabdlg.cpp:822
-#, fuzzy, kde-format
-#| msgid "month(s)"
+#, kde-format
 msgctxt "use date ranges to search files by modified time"
 msgid "month"
 msgid_plural "months"
 msgstr[0] "oy"
+msgstr[1] "oy"
 
 #: kftabdlg.cpp:823
-#, fuzzy, kde-format
-#| msgid "year(s)"
+#, kde-format
 msgctxt "use date ranges to search files by modified time"
 msgid "year"
 msgid_plural "years"
 msgstr[0] "yil"
+msgstr[1] "yil"
 
 #: kquery.cpp:556
-#, fuzzy, kde-format
-#| msgid "Error while using locate"
+#, kde-format
 msgctxt "@title:window"
 msgid "Error while using locate"
-msgstr "Locate dasturini ishlatishda xato roʻy berdi"
+msgstr "locate dan foydalanişda xatolik"
 
 #: main.cpp:27
 #, kde-format
@@ -591,188 +592,147 @@ msgstr "KFind"
 #: main.cpp:28
 #, kde-format
 msgid "KDE file find utility"
-msgstr "KDE fayl qidirish uchun vosita"
+msgstr "KDE fayl qidiriş vositasi"
 
 #: main.cpp:29
-#, fuzzy, kde-format
-#| msgid "(c) 1998-2003, The KDE Developers"
+#, kde-format
 msgid "(c) 1998-2021, The KDE Developers"
-msgstr "(c) 1998-2003, KDE tuzuvchilari"
+msgstr "(c) 1998-2021, KDE işlab çiquvçilari"
 
 #: main.cpp:31
 #, kde-format
 msgctxt "@info:credit"
 msgid "Kai Uwe Broulik"
-msgstr ""
+msgstr "Kai Uwe Broulik"
 
 #: main.cpp:31
 #, kde-format
 msgid "Current Maintainer"
-msgstr "Joriy taʼminlovchi"
+msgstr "Joriy kuzatuvçi (Maintainer)"
 
 #: main.cpp:32
 #, kde-format
 msgctxt "@info:credit"
 msgid "Eric Coquelle"
-msgstr ""
+msgstr "Eric Coquelle"
 
 #: main.cpp:32
-#, fuzzy, kde-format
-#| msgid "Current Maintainer"
+#, kde-format
 msgid "Former Maintainer"
-msgstr "Joriy taʼminlovchi"
+msgstr "Oldingi taʼminotçi"
 
 #: main.cpp:33
 #, kde-format
 msgctxt "@info:credit"
 msgid "Mark W. Webb"
-msgstr ""
+msgstr "Mark W. Webb"
 
 #: main.cpp:33
 #, kde-format
 msgid "Developer"
-msgstr "Tuzuvchi"
+msgstr "Dasturçi"
 
 #: main.cpp:34
 #, kde-format
 msgctxt "@info:credit"
 msgid "Beppe Grimaldi"
-msgstr ""
+msgstr "Beppe Grimaldi"
 
 #: main.cpp:34
 #, kde-format
 msgid "UI Design & more search options"
-msgstr "Grafik dizayn va koʻproq qidiruv parametrlari"
+msgstr "UI dizayni va qöşimça qidiruv parametrlari"
 
 #: main.cpp:35
 #, kde-format
 msgctxt "@info:credit"
 msgid "Martin Hartig"
-msgstr ""
+msgstr "Martin Hartig"
 
 #: main.cpp:36
 #, kde-format
 msgctxt "@info:credit"
 msgid "Stephan Kulow"
-msgstr ""
+msgstr "Stephan Kulow"
 
 #: main.cpp:37
 #, kde-format
 msgctxt "@info:credit"
 msgid "Mario Weilguni"
-msgstr ""
+msgstr "Mario Weilguni"
 
 #: main.cpp:38
 #, kde-format
 msgctxt "@info:credit"
 msgid "Alex Zepeda"
-msgstr ""
+msgstr "Alex Zepeda"
 
 #: main.cpp:39
 #, kde-format
 msgctxt "@info:credit"
 msgid "Miroslav Flídr"
-msgstr ""
+msgstr "Miroslav Flídr"
 
 #: main.cpp:40
 #, kde-format
 msgctxt "@info:credit"
 msgid "Harri Porten"
-msgstr ""
+msgstr "Harri Porten"
 
 #: main.cpp:41
 #, kde-format
 msgctxt "@info:credit"
 msgid "Dima Rogozin"
-msgstr ""
+msgstr "Dima Rogozin"
 
 #: main.cpp:42
 #, kde-format
 msgctxt "@info:credit"
 msgid "Carsten Pfeiffer"
-msgstr ""
+msgstr "Carsten Pfeiffer"
 
 #: main.cpp:43
 #, kde-format
 msgctxt "@info:credit"
 msgid "Hans Petter Bieker"
-msgstr ""
+msgstr "Hans Petter Bieker"
 
 #: main.cpp:44
 #, kde-format
 msgctxt "@info:credit"
 msgid "Waldo Bastian"
-msgstr ""
+msgstr "Waldo Bastian"
 
 #: main.cpp:44
 #, kde-format
 msgid "UI Design"
-msgstr "Grafik dizayn"
+msgstr "UI dizayni"
 
 #: main.cpp:45
 #, kde-format
 msgctxt "@info:credit"
 msgid "Alexander Neundorf"
-msgstr ""
+msgstr "Alexander Neundorf"
 
 #: main.cpp:46
 #, kde-format
 msgctxt "@info:credit"
 msgid "Clarence Dang"
-msgstr ""
+msgstr "Clarence Dang"
 
 #: main.cpp:47
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #: main.cpp:47
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: main.cpp:50
 #, kde-format
 msgid "Path(s) to search"
-msgstr "Qidirish uchun yoʻl(lar)"
-
-#~ msgid "Regular e&xpression"
-#~ msgstr "Doimiy i&foda"
-
-#~ msgid "&Edit..."
-#~ msgstr "&Tahrirlash"
-
-#, fuzzy
-#~| msgid "Find Component"
-#~ msgctxt "Name of the component that finds things"
-#~ msgid "Find Component"
-#~ msgstr "Komponentni qidirish"
-
-#~ msgid "Aborted."
-#~ msgstr "Toʻxtatildi."
-
-#~ msgid "Ready."
-#~ msgstr "Tayyor."
-
-#, fuzzy
-#~ msgid "Do you really want to delete the selected file?"
-#~ msgid_plural "Do you really want to delete the %1 selected files?"
-#~ msgstr[0] "Belgilangan faylni rostdan oʻchirishni istaysizmi?"
-
-#~ msgctxt "Menu item"
-#~ msgid "Open"
-#~ msgstr "Ochish"
-
-#~ msgid "Open Folder"
-#~ msgstr "Jildni ochish"
-
-#~ msgid "Open With..."
-#~ msgstr "...bilan ochish"
-
-#~ msgid "Selected Files"
-#~ msgstr "Belgilangan fayllar"
-
-#~ msgid "&Find"
-#~ msgstr "&Qidirish"
+msgstr "Qidiriş uçun yöl(lar)"
