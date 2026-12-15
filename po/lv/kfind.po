@@ -8,13 +8,14 @@
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kfindpart\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:01+0000\n"
-"PO-Revision-Date: 2026-08-12 10:01+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -28,7 +29,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Find Files/Folders"
-msgstr "Atrodiet datnes/mapes"
+msgstr "Meklēt datnes/mapes"
 
 #: kfinddlg.cpp:48 kfinddlg.cpp:202
 #, kde-format
@@ -72,7 +73,7 @@ msgstr "Nevar atrast norādīto mapi."
 msgid "one item found"
 msgid_plural "%1 items found"
 msgstr[0] "atrasts %1 vienums"
-msgstr[1] "atrasti %1 vienums"
+msgstr[1] "atrasti %1 vienumi"
 msgstr[2] "atrasts %1 vienumu"
 
 #: kfindtreeview.cpp:45
@@ -142,7 +143,7 @@ msgstr "Šī darbība nokopēs pirmā atlasītā vienuma ceļu starpliktuvē."
 #: kfindtreeview.cpp:363
 #, kde-format
 msgid "&Open containing folder(s)"
-msgstr "A&tvērt mapi(es)"
+msgstr "A&tvērt saturošo mapi(-es)"
 
 #: kfindtreeview.cpp:367
 #, kde-format
@@ -180,7 +181,7 @@ msgstr "„KFind“ rezultātu datne"
 #, kde-format
 msgctxt "%1=filename"
 msgid "Results were saved to: %1"
-msgstr "Rezultāti ir saglabāti: %1"
+msgstr "Rezultāti ir saglabāti datnē: %1"
 
 #: kftabdlg.cpp:65
 #, kde-format
@@ -192,7 +193,7 @@ msgstr "&Nosaukums:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "You can use wildcard matching and \";\" for separating multiple names"
-msgstr "Varat lietot aizstājējzīmes un ';', lai atdalītu vairākus nosaukumus"
+msgstr "Varat lietot aizstājējzīmes un „;“, lai atdalītu vairākus nosaukumus"
 
 #: kftabdlg.cpp:74
 #, kde-format
@@ -245,14 +246,14 @@ msgid ""
 msgstr ""
 "<qt>Ievadiet meklējamās datnes nosaukumu. <br />Alternatīvus variantus varat "
 "atdalīt ar semikolu „;“.<br /><br />Datnes nosaukums var saturēt šādus "
-"speciālos simbolus:<ul><li><b>?</b> atbilst jebkura viena rakstzīme</"
-"li><li><b>*</b> atbilst neviena vai vairākas rakstzīmes </li><li><b>[...]</"
-"b> atbilst jebkura no rakstzīmēm iekavās</li></ul><br />Meklēšanas piemēri:"
-"<ul><li><b>*.kwd;*.txt</b> atrod visas datnes, kas beidzas ar .kwd vai .txt</"
-"li><li><b>au[gk]sts</b> atrod „augsts“ un „auksts“</li><li><b>Sve?ki</b> "
-"atrod visas datnes, kas sākas ar „Sve“ un beidzas ar „ki“, un satur tieši "
-"vienu rakstzīmi pa vidu</li><li><b>Mans dokuments.kwd</b> atrod datni ar "
-"tieši šādu nosaukumu</li></ul></qt>"
+"speciālos simbolus:<ul><li><b>?</b> atbilst jebkurai vienai rakstzīmei</"
+"li><li><b>*</b> atbilst nullei vai vairākām jebkādām rakstzīmēm</"
+"li><li><b>[...]</b> atbilst jebkurai no rakstzīmēm iekavās</li></ul><br /"
+">Meklēšanas piemēri:<ul><li><b>*.kwd;*.txt</b> atrod visas datnes, kas "
+"beidzas ar .kwd vai .txt</li><li><b>au[gk]sts</b> atrod „augsts“ un "
+"„auksts“</li><li><b>Sve?ki</b> atrod visas datnes, kas sākas ar „Sve“ un "
+"beidzas ar „ki“, un satur tieši vienu rakstzīmi pa vidu</li><li><b>Mans "
+"dokuments.kwd</b> atrod datni ar tieši šādu nosaukumu</li></ul></qt>"
 
 #: kftabdlg.cpp:121
 #, kde-format
@@ -261,7 +262,7 @@ msgid ""
 "to speed-up the search; remember to update the index from time to time "
 "(using <i>updatedb</i>).</qt>"
 msgstr ""
-"<qt> Šī iespēja ļauj izmantot datņu indeksu, kas veidots ar <i>slocate</i> "
+"<qt>Šī iespēja ļauj izmantot datņu indeksu, kas veidots ar <i>slocate</i> "
 "rīku, lai paātrinātu meklēšanu. Neaizmirstiet laiku pa laikam atjaunot "
 "indeksu (lietojot <i>updatedb</i> komandu).</qt>"
 
@@ -387,7 +388,7 @@ msgid ""
 "contain text (for example program files and images).</qt>"
 msgstr ""
 "<qt>Šī iespēja ļauj meklēt visās datnēs — pat tādās, kas parasti nesatur "
-"tekstu (piemēram programmas un attēli).</qt>"
+"tekstu (piemēram, programmas un attēli).</qt>"
 
 #: kftabdlg.cpp:313
 #, kde-format
@@ -504,12 +505,12 @@ msgstr "Datums nav pareizs."
 #: kftabdlg.cpp:561
 #, kde-format
 msgid "Invalid date range."
-msgstr "Nepareizs datumu diapazons."
+msgstr "Nederīgs datumu diapazons."
 
 #: kftabdlg.cpp:563
 #, kde-format
 msgid "Unable to search dates in the future."
-msgstr "Meklējamais datums ir nākotnē."
+msgstr "Nevar meklēt nākotnes datumus."
 
 #: kftabdlg.cpp:635
 #, kde-format
